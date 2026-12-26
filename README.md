@@ -35,4 +35,4 @@ Use a terminal that shows full colour, such as Windows Terminal, iTerm2 or the o
 
 More reels: [@codecratu on Instagram](https://www.instagram.com/codecratu/)
 
-© 2026 @codecratu. Free to run and learn from. Please do not repost.
+© 2026 codecratu. Free to run and learn from. Please do not repost.
