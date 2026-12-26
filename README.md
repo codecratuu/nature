@@ -33,6 +33,8 @@ Use a terminal that shows full colour, such as Windows Terminal, iTerm2 or the o
 - The letters in `RAMP`
 - The number in `default_rng(21)`, which moves the leaves and grass around
 
+Watch this reel: [Nature on Instagram](https://www.instagram.com/reel/DhaZRpZSiG-/)
+
 More reels: [@codecratu on Instagram](https://www.instagram.com/codecratu/)
 
 © 2026 codecratu. Free to run and learn from. Please do not repost.
